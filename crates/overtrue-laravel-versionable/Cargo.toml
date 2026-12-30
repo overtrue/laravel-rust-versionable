@@ -1,0 +1,19 @@
+[package]
+name = "overtrue-laravel-versionable"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+readme.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+description = "Model version history and rollback for Laravel Rust."
+keywords = ["versioning", "sqlite", "history", "rollback"]
+
+[dependencies]
+laravel-rust.workspace = true
+overtrue-versionable = { version = "0.1.0", path = "../overtrue-versionable" }
+
+[dev-dependencies]
+serde_json.workspace = true
